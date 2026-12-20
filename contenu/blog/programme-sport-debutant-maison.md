@@ -1,7 +1,7 @@
 ---
 titre: Programme sport débutant maison : 4 semaines sans matériel
 description: Programme sport débutant maison et sans matériel : 4 semaines de séances de 10 minutes, sur une chaise puis debout, pour démarrer quand tu es sédentaire.
-date: 2026-12-20
+date: 2026-12-14
 mots-cles: programme sport débutant maison, programme sport débutant sans matériel, programme sport débutant, routine sport débutant, planning sport débutant, comment commencer le sport à la maison, sport débutant à la maison
 image: /images/blog/programme-sport-debutant-maison.webp
 image-alt: Une femme en haut gris et legging noir se lève d'une chaise en bois calée contre le mur vert sauge d'un salon haussmannien lumineux
