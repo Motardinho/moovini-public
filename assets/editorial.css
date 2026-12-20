@@ -19,3 +19,37 @@
 .editorial .seance-carte{background:#fff;color:#225b65;border:1px solid #dce6df;border-radius:24px;padding:30px 32px 28px;margin-top:8px}.editorial .seance-carte .seance-tete{position:static;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;background:none;border-radius:0;padding:0;box-shadow:none}.editorial .seance-carte .seance-tete p{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:800;color:#287e73}.editorial .seance-carte .seance-tete h2{font-size:30px;line-height:1.15;margin-top:8px;letter-spacing:-.03em;color:#225b65}.editorial .seance-carte .seance-duree{position:static;flex:none;background:#225b65;color:#faf7f1;padding:6px 14px;font-size:14px}.editorial .seance-carte .reperes{max-width:none;margin:26px 0 0;padding-top:22px;border-top:1px solid #e1e9e3;gap:18px 28px;grid-template-columns:repeat(5,minmax(0,1fr))}.editorial .seance-carte .reperes div{background:none;box-shadow:none;border-radius:0;padding:0}.editorial .seance-carte .reperes dt{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:#6b8580}.editorial .seance-carte .reperes dd{margin:6px 0 0;font-size:16px;line-height:1.4;font-weight:600;color:#225b65}
 @media(max-width:800px){.editorial .seance-carte .reperes{grid-template-columns:repeat(2,minmax(0,1fr))}.editorial .seance-carte .reperes div:last-child{grid-column:1/-1}}
 @media(max-width:480px){.editorial .seance-carte{padding:24px 20px}.editorial .seance-carte .seance-tete h2{font-size:24px}}
+
+/* Style « Houle » de la fiche App Store (20 décembre 2026) : menu, bandeau de titre et bas de page en pétrole, corail pour
+   les accents, corps clair pour la lecture. */
+.editorial{--corail-vif:#ffa58a;overflow-x:clip}
+.editorial .v-nav{background:#061e30}.editorial .v-brand img{content:url(/images/houle/symbole-ivoire.svg);width:auto;height:34px;border-radius:0}
+.editorial .v-nav a:hover{color:var(--corail-vif)}
+.editorial .v-nav .v-download,.editorial .v-nav .v-download:hover{background:var(--corail-vif);border-color:var(--corail-vif);color:#06222f;font-weight:700}
+.editorial .v-nav nav a[aria-current]{color:var(--corail-vif)}
+.editorial:not(.pratique) main{padding-top:0}
+.editorial .ariane{position:relative;z-index:1;margin:-1px calc(50% - 50vw) -1px;padding:14px max(32px,calc(50vw - 558px)) 0;background:#061e30}
+.editorial .ariane ol{margin:0;color:#b9d3cf}.editorial .ariane a{color:#b9d3cf}.editorial .ariane li+li::before{color:#8ad9ce88}
+.editorial .entete-page{position:relative;isolation:isolate;overflow:hidden;border-radius:0;margin:-1px calc(50% - 50vw) 48px;padding:44px max(32px,calc(50vw - 558px)) 92px;
+  background:radial-gradient(ellipse 800px 500px at 82% 20%,#175d66,transparent 80%),linear-gradient(180deg,#061e30,#0a3441)}
+.editorial .entete-page::before{content:'';position:absolute;inset:0;z-index:-1;opacity:.24;background:radial-gradient(circle,#55dfc8 0 2.4px,transparent 3px) 0 0/22px 22px;
+  -webkit-mask-image:radial-gradient(ellipse 34% 90% at 97% 10%,#000,transparent);mask-image:radial-gradient(ellipse 34% 90% at 97% 10%,#000,transparent)}
+.editorial .entete-page::after{content:'';position:absolute;left:0;right:0;bottom:-170px;height:290px;z-index:-1;opacity:.7;background:url(/images/houle/vague.svg) center/100% 100% no-repeat}
+.editorial .entete-page h1{color:#fffaf0;font-weight:700;letter-spacing:-.044em;text-wrap:balance}
+.editorial .entete-page .surtitre{color:#8ad9ce;text-transform:none;letter-spacing:0;font-size:15px;font-weight:700}
+.editorial .entete-page .chapeau,.editorial .entete-page .chapeau p{color:#d2e8e4}
+.editorial .v-bottom{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse 900px 600px at 50% 20%,#175d66,transparent 80%),linear-gradient(180deg,#0a3441,#061e30 70%)}
+.editorial .v-bottom::before{content:'';position:absolute;inset:0;z-index:-1;opacity:.22;background:radial-gradient(circle,#55dfc8 0 2.4px,transparent 3px) 0 0/22px 22px;
+  -webkit-mask-image:radial-gradient(ellipse 30% 45% at 98% 12%,#000,transparent),radial-gradient(ellipse 30% 45% at 2% 35%,#000,transparent);mask-image:radial-gradient(ellipse 30% 45% at 98% 12%,#000,transparent),radial-gradient(ellipse 30% 45% at 2% 35%,#000,transparent)}
+.editorial .v-cta h2{font-weight:700;letter-spacing:-.044em}.editorial .v-cta h2 em{color:var(--corail-vif);white-space:nowrap}
+.editorial .v-cta .v-eyebrow{text-transform:none;letter-spacing:0;font-size:17px;font-weight:700;color:#8ad9ce}
+.editorial .v-footer a:hover{color:var(--corail-vif)}.editorial .v-footer{border-color:#8ad9ce44}
+.editorial .dans-appli{background:linear-gradient(135deg,#061e30,#145260)}.editorial .dans-appli h2{color:var(--corail-vif)}
+@media(max-width:800px){.editorial .v-brand img{height:26px;width:auto}.editorial .ariane{padding:8px 22px 0}.editorial .entete-page{padding:26px 22px 64px;margin-bottom:32px;border-radius:0}.editorial .entete-page::after{height:200px;bottom:-120px}}
+html:has(>.editorial){overflow-x:clip}
+.editorial .entete-page p{color:#d2e8e4}.editorial .entete-page .chapeau+p,.editorial .entete-page p:last-child:not(.chapeau){color:#8ad9ce}
+.editorial .entete-page .chapeau a{color:var(--corail-vif)}
+/* Fiche d'exercice : même bandeau. */
+.editorial .fiche-tete{position:relative;isolation:isolate;max-width:none;margin:-1px calc(50% - 50vw) 36px;padding:34px max(32px,calc(50vw - 558px)) 44px;background:radial-gradient(ellipse 800px 500px at 82% 20%,#175d66,transparent 80%),linear-gradient(180deg,#061e30,#0a3441)}
+.editorial .fiche-tete h1{color:#fffaf0;font-size:clamp(34px,4.6vw,58px);letter-spacing:-.044em}.editorial .fiche-tete .chapeau{color:#d2e8e4}
+@media(max-width:800px){.editorial .fiche-tete{padding:22px 22px 34px}}

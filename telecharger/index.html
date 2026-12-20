@@ -28,12 +28,14 @@
   })();
 </script>
 <style>
-  :root { --bg: #F5F0E8; --card: #FFFFFF; --ink: #225B65; --muted: #5A7177; --accent: #2E8F86; }
+  @font-face { font-family: 'Plus Jakarta Sans'; font-weight: 200 800; font-display: swap; src: url(../fonts/plus-jakarta-sans-latin.woff2) format('woff2'); }
+  :root { --bg: #061E30; --ink: #FFFAF0; --muted: #D2E8E4; --accent: #FFA58A; }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  body { margin: 0; min-height: 100svh; background: var(--bg) radial-gradient(ellipse 900px 700px at 70% 30%, #175D66, transparent 80%); color: var(--ink); font: 17px/1.6 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
   main { max-width: 560px; margin: 0 auto; padding: 56px 16px 64px; text-align: center; }
-  .symbole { width: 72px; height: 72px; border-radius: 18px; }
-  h1 { font-size: 28px; line-height: 1.25; margin: 18px 0 8px; }
+  .symbole { width: 97px; height: 72px; }
+  h1 em { font-style: normal; color: var(--accent); }
+  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -.04em; margin: 18px 0 8px; }
   p { margin: 0 0 22px; color: var(--muted); }
   .boutiques { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin: 8px 0 28px; }
   .badge-apple, .badge-google { display: inline-flex; flex: none; border-radius: 9px; }
@@ -46,8 +48,8 @@
 </head>
 <body>
 <main>
-  <img class="symbole" src="../apple-touch-icon.png" width="72" height="72" alt="">
-  <h1>Télécharge Moovini</h1>
+  <img class="symbole" src="../images/houle/symbole-ivoire.svg" width="97" height="72" alt="">
+  <h1>Se (re)mettre <em>au sport ?</em></h1>
   <p>Des séances de sport doux de 10 à 30 minutes, sur une chaise, debout ou au sol. 7 jours d'essai gratuit.</p>
   <div class="boutiques">
     <a class="badge-apple" id="lien-apple" href="https://apps.apple.com/fr/app/apple-store/id6825750322?pt=129550693&amp;ct=telecharger&amp;mt=8" rel="noopener"><img src="../images/badge-app-store-fr.svg" alt="Télécharger dans l’App Store" width="177" height="56"></a>
